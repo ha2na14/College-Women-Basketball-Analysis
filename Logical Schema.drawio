@@ -5,22 +5,34 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="b_DVtIHNWHEjykxP5dxs-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;u&gt;Game_ID&lt;/u&gt;" vertex="1">
-          <mxGeometry height="40" width="100" x="100" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="120" y="40" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="GAME" vertex="1">
-          <mxGeometry height="30" width="60" x="30" y="45" as="geometry" />
+          <mxGeometry height="30" width="60" x="50" y="45" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-3" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Season" vertex="1">
-          <mxGeometry height="40" width="100" x="200" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="220" y="40" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-4" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Neutral_Site" vertex="1">
-          <mxGeometry height="40" width="100" x="500" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="520" y="40" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-5" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Game_Date" vertex="1">
-          <mxGeometry height="40" width="100" x="400" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="420" y="40" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-6" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Season_Type" vertex="1">
-          <mxGeometry height="40" width="100" x="300" y="40" as="geometry" />
+          <mxGeometry height="40" width="100" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-8" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Conference_Competition" vertex="1">
+          <mxGeometry height="40" width="160" x="620" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="PERFORMANCE" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-11" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Game_ID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-12" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Team_ID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="220" y="120" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
