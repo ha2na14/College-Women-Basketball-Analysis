@@ -1,8 +1,5 @@
 # D1 Women's Basketball Performance Analysis
 
-**BAIS 6050 | Fall 2026**  
-**Team:** Hana Bui, Logan Kee, and Rynnie Sachdev
-
 ## 1. Project Purpose and Audience
 
 Our Oracle APEX project helps NCAA Division I women's basketball coaches explore performance statistics associated with winning. The analysis covers seasons 2022 through 2026 and compares game results, season-to-season patterns, defense, game location, and rebounding. Coaches can use the reports to identify strengths and areas for improvement. The application explores past performance; it does not predict results.
