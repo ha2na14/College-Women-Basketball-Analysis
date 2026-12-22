@@ -34,6 +34,9 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-12" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Team_ID&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="100" x="220" y="120" as="geometry" />
         </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-13" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="320" y="120" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
