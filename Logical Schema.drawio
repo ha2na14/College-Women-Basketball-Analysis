@@ -13,7 +13,7 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-3" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Season" vertex="1">
           <mxGeometry height="40" width="100" x="200" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="OZ08HY-1zMOpPcjZlySP-4" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Season" vertex="1">
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-4" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Neutral_Site" vertex="1">
           <mxGeometry height="40" width="100" x="500" y="40" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-5" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Game_Date" vertex="1">
