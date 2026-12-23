@@ -12,7 +12,7 @@ Our team built one Oracle APEX application with five analytical questions, repor
 
 ## 3. Data Sources, Scope, and Database Design
 
-The main source is the course Love Data Week women's basketball dataset, including `team_box.csv` and `games.csv`. The project scope is NCAA Division I women's basketball for the 2022–2026 seasons. Five related tables organize the data: `TEAMS`, `CONFERENCE`, `GAME`, `TEAM_SEASON`, and `PERFORMANCE`. `TEAM_SEASON` records conference membership by season, so conference changes are represented correctly. `PERFORMANCE` stores each team's game-level statistics. The final keys and data types should be verified against Oracle.
+The main source is the course Love Data Week women's basketball dataset, including `team_box.csv` and `games.csv`. The project scope is NCAA Division I women's basketball for the 2022–2026 seasons. Five related tables organize the data: `TEAMS`, `CONFERENCE`, `GAME`, `TEAM_SEASON`, and `PERFORMANCE`. `TEAM_SEASON` records conference membership by season, so conference changes are represented correctly. `PERFORMANCE` stores each team's game-level statistics. The final keys and data types should be verified against Oracle. As the data folder is too heavy, we don't include it in this repository.
 
 ## 6. Data Selection, Cleaning, and Loading
 
