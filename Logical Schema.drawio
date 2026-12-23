@@ -52,7 +52,7 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-18" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Offensive_Rebounds" vertex="1">
           <mxGeometry height="40" width="130" x="970" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="OZ08HY-1zMOpPcjZlySP-19" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-19" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Field_Goal_Pct" vertex="1">
           <mxGeometry height="40" width="130" x="320" y="170" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-20" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
@@ -67,7 +67,7 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-23" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
           <mxGeometry height="40" width="130" x="580" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="OZ08HY-1zMOpPcjZlySP-24" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-24" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Fiekd_Goals_Mades" vertex="1">
           <mxGeometry height="40" width="130" x="450" y="170" as="geometry" />
         </mxCell>
       </root>
