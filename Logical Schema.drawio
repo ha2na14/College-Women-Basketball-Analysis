@@ -37,6 +37,39 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-13" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
           <mxGeometry height="40" width="130" x="320" y="120" as="geometry" />
         </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-14" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Defensive_Rebounds" vertex="1">
+          <mxGeometry height="40" width="130" x="840" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-15" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Blocks" vertex="1">
+          <mxGeometry height="40" width="130" x="710" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-16" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Assists" vertex="1">
+          <mxGeometry height="40" width="130" x="580" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-17" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Score" vertex="1">
+          <mxGeometry height="40" width="130" x="450" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-18" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Offensive_Rebounds" vertex="1">
+          <mxGeometry height="40" width="130" x="970" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-19" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="320" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-20" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="970" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-21" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="840" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-22" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="710" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-23" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="580" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-24" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Home_Away" vertex="1">
+          <mxGeometry height="40" width="130" x="450" y="170" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
