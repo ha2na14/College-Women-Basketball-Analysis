@@ -28,8 +28,14 @@
         <mxCell id="OZ08HY-1zMOpPcjZlySP-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="PERFORMANCE" vertex="1">
           <mxGeometry height="30" width="60" x="30" y="130" as="geometry" />
         </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-51" edge="1" parent="1" source="OZ08HY-1zMOpPcjZlySP-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="b_DVtIHNWHEjykxP5dxs-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-11" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Game_ID&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="100" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-52" edge="1" parent="1" source="OZ08HY-1zMOpPcjZlySP-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OZ08HY-1zMOpPcjZlySP-34">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-12" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Team_ID&lt;/span&gt;" vertex="1">
           <mxGeometry height="40" width="100" x="220" y="120" as="geometry" />
@@ -111,6 +117,36 @@
         </mxCell>
         <mxCell id="OZ08HY-1zMOpPcjZlySP-38" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Team_Name" vertex="1">
           <mxGeometry height="40" width="100" x="320" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-40" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="TEAM_SEASON" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-53" edge="1" parent="1" source="OZ08HY-1zMOpPcjZlySP-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="OZ08HY-1zMOpPcjZlySP-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-44" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Team_ID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-45" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;u&gt;Season&lt;/u&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="220" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-54" edge="1" parent="1" source="OZ08HY-1zMOpPcjZlySP-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OZ08HY-1zMOpPcjZlySP-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-46" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;border-bottom: 1px dashed; margin-bottom: 5px;&quot;&gt;Conference_ID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-47" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="CONFERENCE" vertex="1">
+          <mxGeometry height="30" width="60" x="30" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-48" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;u&gt;Conference_ID&lt;/u&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="120" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-49" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Conference_Name" vertex="1">
+          <mxGeometry height="40" width="110" x="220" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="OZ08HY-1zMOpPcjZlySP-50" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="Conference_Abbreviation" vertex="1">
+          <mxGeometry height="40" width="160" x="330" y="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
